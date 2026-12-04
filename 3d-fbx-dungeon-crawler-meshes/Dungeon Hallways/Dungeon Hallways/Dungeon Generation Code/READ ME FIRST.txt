@@ -1,0 +1,7 @@
+The code provided is in an as-is form it crashes sometimes...
+I have been meaning to rewrite this and make it more managable,
+but I just haven't had the time with my current projects.
+
+It should be adaptable to Unity C# and unreal C++...
+
+The exe may crash just run it again - since it has a bad seed.

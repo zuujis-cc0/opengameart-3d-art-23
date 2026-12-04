@@ -1,0 +1,22 @@
+#
+## Alias OBJ Material File
+# Exported from SketchUp, (c) 2000-2012 Trimble Navigation Limited
+
+newmtl Wood_Veneer_02
+Ka 0.000000 0.000000 0.000000
+Kd 0.745098 0.501961 0.356863
+Ks 0.330000 0.330000 0.330000
+map_Kd handaxe/Wood_Veneer_02.jpg
+
+newmtl Steel
+Ka 0.000000 0.000000 0.000000
+Kd 0.513725 0.498039 0.498039
+Ks 0.330000 0.330000 0.330000
+map_Kd handaxe/Steel.jpg
+
+newmtl Metal_Corrugated_Shiny
+Ka 0.000000 0.000000 0.000000
+Kd 0.788235 0.788235 0.788235
+Ks 0.330000 0.330000 0.330000
+map_Kd handaxe/Metal_Corrugated_Shiny.jpg
+

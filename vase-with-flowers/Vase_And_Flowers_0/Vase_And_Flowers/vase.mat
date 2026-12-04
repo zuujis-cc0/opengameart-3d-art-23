@@ -1,0 +1,8 @@
+MadeOf Wood
+
+PhongEnvironment
+{
+	DiffuseMap base/texturelib/grey.tga
+	NormalMap base/texturelib/flatNorm.tga
+}
+

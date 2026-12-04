@@ -1,0 +1,57 @@
+#
+## Alias OBJ Material File
+# Exported from SketchUp, (c) 2000-2012 Trimble Navigation Limited
+
+newmtl _1
+Ka 0.000000 0.000000 0.000000
+Kd 0.745098 0.454902 0.207843
+Ks 0.330000 0.330000 0.330000
+map_Kd shortswords/_1.jpg
+
+newmtl Wood_Veneer_02
+Ka 0.000000 0.000000 0.000000
+Kd 0.745098 0.501961 0.356863
+Ks 0.330000 0.330000 0.330000
+map_Kd shortswords/Wood_Veneer_02.jpg
+
+newmtl Stone_Marble
+Ka 0.000000 0.000000 0.000000
+Kd 0.560784 0.541176 0.533333
+Ks 0.330000 0.330000 0.330000
+map_Kd shortswords/Stone_Marble.jpg
+
+newmtl Stone_Vein_Gray
+Ka 0.000000 0.000000 0.000000
+Kd 0.650980 0.647059 0.647059
+Ks 0.330000 0.330000 0.330000
+map_Kd shortswords/Stone_Vein_Gray.jpg
+
+newmtl _2
+Ka 0.000000 0.000000 0.000000
+Kd 0.756863 0.529412 0.172549
+Ks 0.330000 0.330000 0.330000
+map_Kd shortswords/_2.jpg
+
+newmtl _3
+Ka 0.000000 0.000000 0.000000
+Kd 0.376471 0.376471 0.376471
+Ks 0.330000 0.330000 0.330000
+map_Kd shortswords/_3.jpg
+
+newmtl Metal_Corrugated_Shiny
+Ka 0.000000 0.000000 0.000000
+Kd 0.756863 0.756863 0.756863
+Ks 0.330000 0.330000 0.330000
+map_Kd shortswords/Metal_Corrugated_Shiny.jpg
+
+newmtl _4
+Ka 0.000000 0.000000 0.000000
+Kd 0.231373 0.756863 0.682353
+Ks 0.330000 0.330000 0.330000
+map_Kd shortswords/_4.jpg
+
+newmtl FrontColor
+Ka 0.000000 0.000000 0.000000
+Kd 1.000000 1.000000 1.000000
+Ks 0.330000 0.330000 0.330000
+

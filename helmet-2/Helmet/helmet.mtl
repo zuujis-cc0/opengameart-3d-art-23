@@ -1,0 +1,22 @@
+#
+## Alias OBJ Material File
+# Exported from SketchUp, (c) 2000-2012 Trimble Navigation Limited
+
+newmtl black_steel
+Ka 0.000000 0.000000 0.000000
+Kd 0.317647 0.317647 0.317647
+Ks 0.330000 0.330000 0.330000
+map_Kd helmet/black_steel.jpg
+
+newmtl Metal_Corrugated_Shiny
+Ka 0.000000 0.000000 0.000000
+Kd 0.756863 0.756863 0.756863
+Ks 0.330000 0.330000 0.330000
+map_Kd helmet/Metal_Corrugated_Shiny.jpg
+
+newmtl gold
+Ka 0.000000 0.000000 0.000000
+Kd 0.756863 0.627451 0.094118
+Ks 0.330000 0.330000 0.330000
+map_Kd helmet/gold.jpg
+
